@@ -380,3 +380,16 @@ kbd { font: 13px var(--type); padding: 0 6px; border: 1px solid var(--ink3); bor
 .gg-disc { margin: 14px 0 0; padding-top: 10px; border-top: 1px dashed var(--ink3); font-size: 13px; color: var(--ink2); line-height: 1.45; }
 .getgame.compact { margin-top: 22px; }
 footer .disc { font-size: 12.5px; opacity: .8; }
+
+/* wide screens (11 Dec 2026): the header, the menu and the title card keep to the page's own width */
+:root { --edge: max(26px, calc((100vw - 1200px) / 2 + 18px)); }
+header.bar { padding-left: var(--edge); padding-right: var(--edge); }
+.hero { padding-left: var(--edge); padding-right: var(--edge); }
+.hero .credit { right: var(--edge); }
+header.bar { gap: 16px; }
+nav.menu { gap: 5px; }
+nav.menu a { font-size: 14px; padding: 6px 9px 7px; }
+.bar .sub { font-size: 14px; letter-spacing: .12em; }
+.bar .brand { display: flex; flex-direction: column; align-items: center; gap: 3px; }
+.bar .brand .sub { font-size: 12px; letter-spacing: .2em; }
+header.bar { padding-top: 8px; padding-bottom: 8px; }
