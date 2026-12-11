@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mechanics | Over the Lines</title>
+<meta name="claude:search" content="The website of Over the Lines, a dynamic historical campaign for the flight simulator IL-2 Great Battles: Flying Circus, set on the Western Front of the First World War. Pages on its battles, its numbers, a pilot's manual, configuration, mechanics, download and roadmap, styled as a squadron record book on cream paper with period photographs.">
+<meta name="description" content="How a mission is made, the core loop of morale, comrades and supply that shapes the next one, the sky around you, the Mess and the weather.">
+<link rel="preload" href="fonts/im-fell-english-sc-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css"></head>
+<body>
+<header class="bar"><a class="lockup" href="index.html" aria-label="Over the Lines, home"><span class="b"></span><span class="w">OVER THE LINES</span><span class="r"></span></a>
+<span class="sub">The Great War 1915 - 1918</span>
+<nav class="menu"><a href="index.html">Home</a><a href="numbers.html">In numbers</a><a href="mechanics.html" class=on>Mechanics</a><a href="battles.html">Battles</a><a href="map.html">Map</a><a href="tutorial.html">Tutorial</a><a href="roadmap.html">Roadmap</a><a href="configuration.html">Configuration</a><a href="help.html">Help wanted</a></nav></header>
+<div class="hero"><div class="ph" style="background-image:url(img/period/11fff09fa4.jpg);--pos:center"></div>
+<div class="card"><div class="docket">FILE No. 2  -  HOW IT WORKS</div><h1>Mechanics</h1><p class="lead">How a mission is made, the core loop of morale, comrades and supply that shapes the next one, the sky around you, the Mess and the weather.</p>
+<span class="stamp">Technical</span></div>
+<div class="credit">Dayton-Wright DH-4 of the 354th Aero Squadron flying over the front line trenches in the &middot; <a href="https://commons.wikimedia.org/wiki/File:354th_Aero_Squadron_-_DH-4_over_trenches.jpg">Air Service, United States Army, Public domain, via Wikimedia Commons</a></div></div>
+<main>
+<div class="sheet">
+<nav class="filetabs"><a href="#missions">How a mission is made</a><a href="#loop">The core loop</a><a href="#sky">The sky around you</a><a href="#mess">The Mess</a><a href="#weather">Weather</a></nav>
+<h2 id="missions">How a mission is made</h2>
+<p class="lead2">Every campaign day the generator builds one IL-2 mission from two things: the war as it really was on that day,
+and what your campaign has done to it so far. History sets the stage; the core loop decides how hard the day is to fly.</p>
+<div class="two"><div class="slip"><b>From the history</b><ul class="ticks">
+<li>The date, and the 23 offensives on their real dates.</li>
+<li>Your squadron's real aerodrome, role and aircraft on that day.</li>
+<li>The front line of the day, one of 24 historical lines.</li>
+<li>The weather that really happened, from historical records.</li>
+<li>Real aces, flying with their own squadrons on their real dates.</li></ul></div>
+<div class="slip"><b>From your campaign</b><ul class="ticks">
+<li><a href="#morale">Morale</a>: how big the flights are and how well your wingmen fly.</li>
+<li><a href="#fatigue">Fatigue and experience</a>: who is fit to fly, and how well.</li>
+<li><a href="#comrades">Comrades</a>: who asks to fly beside you.</li>
+<li><a href="#supply">Supply</a>: how many flights, guns and lorries each side puts up in the sector.</li>
+<li>Reconnaissance: photographed dumps turn up in your bombing orders.</li></ul></div></div>
+<div class="row"><div><p>The generator picks a mission type from a catalogue weighted by nation, role and year after the public
+histories: German fighters mostly fight over their own lines, the RFC flies deep offensive patrols, ground attack grows in 1917-18.
+The target comes from IL-2's own map: towns, aerodromes, railway stations, bridges, factories, battery positions, troop camps,
+forts, the front and the balloon lines. Which side holds a target is decided by the front line of the mission date.</p>
+<p><b>While a battle is on</b>, its sector is a much harder place to fly: more flights and escorts, orders turn to close support and
+contact patrols for the attacking infantry, a morning sortie can be followed by an afternoon one, dumps drain, enemy raids come more
+often, leave is not granted and transfers are harder to get. On the first day of an offensive the evening report says how the
+attacker's build-up stood and whether your squadron's raids disrupted it.</p></div>
+<figure class="shot"><img src="img/app/briefing.jpg" alt="The briefing: FA 10 on artillery observation, 1 April 1917, with every flight of its side on the map." loading="lazy"><figcaption>The briefing: FA 10 on artillery observation, 1 April 1917, with every flight of its side on the map.</figcaption></figure></div>
+<h3>The mission catalogue</h3><div class="tbl"><table><thead><tr><th>Mission</th><th>Flown by</th><th>The orders say</th></tr></thead><tbody><tr><td>Aerodrome Attack</td><td>fighters</td><td>Attack the enemy aerodrome: aircraft on the ground, hangars and anti-aircraft guns.</td></tr><tr><td>Aerodrome Defence</td><td>fighters</td><td>Patrol over our aerodrome; the enemy has been attacking airfields in this sector.</td></tr><tr><td>Artillery Observation</td><td>two-seaters</td><td>Range our battery onto the enemy position. Work just over the lines in a figure of eight, watch the bursts and send corrections by wireless until the shoot is done.</td></tr><tr><td>Balloon Attack</td><td>fighters</td><td>Destroy the enemy observation balloon. Expect heavy fire from the ground around it.</td></tr><tr><td>Balloon Defence</td><td>fighters</td><td>Guard our observation balloon against enemy balloon attackers.</td></tr><tr><td>Barrier Patrol</td><td>fighters</td><td>Fly a barrier patrol behind our lines and catch any enemy machine that gets through.</td></tr><tr><td>Bombing the Front</td><td>two-seaters</td><td>Bomb the enemy positions close behind his front line.</td></tr><tr><td>Bridge Attack</td><td>bombers, two-seaters</td><td>Bomb the bridge to cut the enemy supply route.</td></tr><tr><td>Close Air Support</td><td>fighters, two-seaters</td><td>Our infantry and tanks are going over the top. Fly low ahead of the advance and attack the enemy trenches, machine-gun posts and batteries holding it up. Watch for our own troops below you.</td></tr><tr><td>Contact Patrol</td><td>two-seaters</td><td>Our infantry are attacking. Fly low along the front, find how far they have got and bring the line back to headquarters.</td></tr><tr><td>Cross-Country Flight</td><td>bombers, two-seaters</td><td>Nothing doing at the front today. Fly a cross-country route over our back areas to keep your map-reading sharp - find each turning point from the ground and return to the aerodrome.</td></tr><tr><td>Deep Offensive Patrol</td><td>fighters</td><td>Sweep well behind the enemy lines and bring his fighters to battle over his own ground.</td></tr><tr><td>Escort</td><td>fighters</td><td>Meet our two-seaters at the rendezvous and protect them over the target. Stay with them.</td></tr><tr><td>Interception</td><td>fighters</td><td>Enemy machines have been reported working over our sector. Find them and drive them off.</td></tr><tr><td>Line Patrol</td><td>fighters</td><td>Patrol our side of the front and keep enemy machines away from our trenches and two-seaters.</td></tr><tr><td>Lone Wolf</td><td>fighters</td><td>You have earned a free hand: go out alone and hunt over the lines. Pick your fight, use the sun and the clouds, and come home with the claim confirmed.</td></tr><tr><td>Night Bombing</td><td>bombers, two-seaters</td><td>Bomb the objective after dark. Navigate by roads, rivers and railways; searchlights and Archie will be waiting, and so may the odd night fighter.</td></tr><tr><td>Night Interception</td><td>fighters</td><td>Enemy night bombers are expected over our back areas. Patrol the approaches and look for exhausts against the sky.</td></tr><tr><td>Offensive Patrol</td><td>fighters</td><td>Cross the lines and patrol over the enemy trenches. Engage any enemy aircraft you meet.</td></tr><tr><td>Railway Attack</td><td>bombers, two-seaters</td><td>Bomb the railway station and the trains supplying the enemy front.</td></tr><tr><td>Rear Area Bombing</td><td>bombers, two-seaters</td><td>Bomb the objective behind the enemy lines: billets, depots and communications.</td></tr><tr><td>Reconnaissance</td><td>two-seaters</td><td>Photograph the objective: fly straight, level runs across it so the plates overlap, then bring them home. Do not get drawn into a fight - a run spoiled by turning is a wasted sortie.</td></tr><tr><td>Routine Patrol</td><td>fighters</td><td>The sector is quiet. Fly a routine patrol of our lines with a small flight, keep an eye on the enemy&#x27;s side and turn back any intruder.</td></tr><tr><td>Scramble</td><td>fighters, two-seaters</td><td>Enemy aircraft are approaching. Get airborne at once and engage them.</td></tr><tr><td>Squadron Training</td><td>bombers, fighters, two-seaters</td><td>The squadron is working up on its machines before it goes to the front in earnest. Formation flying and practice manoeuvres behind our lines: keep station on the leader and learn the type.</td></tr><tr><td>Test Flight</td><td>bombers, fighters, two-seaters</td><td>The mechanics have been at your machine - rigging, engine and controls. Fly a few circuits of the aerodrome, check that she flies true and the engine gives full power, and report anything amiss.</td></tr><tr><td>Trench Strafing</td><td>fighters</td><td>Attack enemy troops, guns and transport at low level near the front.</td></tr></tbody></table></div>
+<h3>How often: fighter orders by nation</h3>
+<div class="tbl"><table><caption>Share of the catalogue weight for fighter squadrons, before the day's situation is applied</caption><thead><tr><th>Mission</th><th class=n>German 1917</th><th class=n>British 1917</th><th class=n>French 1917</th><th class=n>American 1918</th></tr></thead><tbody><tr><td>Aerodrome Attack</td><td class=n>&ndash;</td><td class=n>2%</td><td class=n>&ndash;</td><td class=n>&ndash;</td></tr><tr><td>Aerodrome Defence</td><td class=n>3%</td><td class=n>&ndash;</td><td class=n>&ndash;</td><td class=n>&ndash;</td></tr><tr><td>Balloon Attack</td><td class=n>4%</td><td class=n>6%</td><td class=n>7%</td><td class=n>9%</td></tr><tr><td>Balloon Defence</td><td class=n>5%</td><td class=n>&ndash;</td><td class=n>3%</td><td class=n>&ndash;</td></tr><tr><td>Barrier Patrol</td><td class=n>8%</td><td class=n>&ndash;</td><td class=n>&ndash;</td><td class=n>&ndash;</td></tr><tr><td>Close Air Support</td><td class=n>8%</td><td class=n>9%</td><td class=n>9%</td><td class=n>13%</td></tr><tr><td>Deep Offensive Patrol</td><td class=n>2%</td><td class=n>17%</td><td class=n>9%</td><td class=n>9%</td></tr><tr><td>Escort</td><td class=n>11%</td><td class=n>14%</td><td class=n>15%</td><td class=n>12%</td></tr><tr><td>Interception</td><td class=n>16%</td><td class=n>5%</td><td class=n>6%</td><td class=n>6%</td></tr><tr><td>Line Patrol</td><td class=n>16%</td><td class=n>6%</td><td class=n>12%</td><td class=n>9%</td></tr><tr><td>Lone Wolf</td><td class=n>2%</td><td class=n>2%</td><td class=n>2%</td><td class=n>1%</td></tr><tr><td>Offensive Patrol</td><td class=n>6%</td><td class=n>17%</td><td class=n>18%</td><td class=n>18%</td></tr><tr><td>Routine Patrol</td><td class=n>4%</td><td class=n>5%</td><td class=n>5%</td><td class=n>5%</td></tr><tr><td>Scramble</td><td class=n>8%</td><td class=n>5%</td><td class=n>6%</td><td class=n>5%</td></tr><tr><td>Squadron Training</td><td class=n>5%</td><td class=n>6%</td><td class=n>6%</td><td class=n>6%</td></tr><tr><td>Test Flight</td><td class=n>1%</td><td class=n>1%</td><td class=n>2%</td><td class=n>1%</td></tr><tr><td>Trench Strafing</td><td class=n>&ndash;</td><td class=n>6%</td><td class=n>&ndash;</td><td class=n>6%</td></tr></tbody></table></div>
+<h3>Two-seater orders, 1917</h3><div class="tbl"><table><thead><tr><th>Mission</th><th class=n>German</th><th class=n>British</th></tr></thead><tbody><tr><td>Artillery Observation</td><td class=n>22%</td><td class=n>21%</td></tr><tr><td>Bombing the Front</td><td class=n>11%</td><td class=n>11%</td></tr><tr><td>Bridge Attack</td><td class=n>3%</td><td class=n>3%</td></tr><tr><td>Close Air Support</td><td class=n>4%</td><td class=n>4%</td></tr><tr><td>Contact Patrol</td><td class=n>7%</td><td class=n>11%</td></tr><tr><td>Cross-Country Flight</td><td class=n>4%</td><td class=n>4%</td></tr><tr><td>Night Bombing</td><td class=n>2%</td><td class=n>2%</td></tr><tr><td>Railway Attack</td><td class=n>6%</td><td class=n>6%</td></tr><tr><td>Rear Area Bombing</td><td class=n>7%</td><td class=n>7%</td></tr><tr><td>Reconnaissance</td><td class=n>22%</td><td class=n>21%</td></tr><tr><td>Scramble</td><td class=n>2%</td><td class=n>2%</td></tr><tr><td>Squadron Training</td><td class=n>7%</td><td class=n>7%</td></tr><tr><td>Test Flight</td><td class=n>2%</td><td class=n>2%</td></tr></tbody></table></div>
+<h3>The day's situation</h3><div class="tbl"><table><thead><tr><th>Mission</th><th>When it is offered</th></tr></thead><tbody><tr><td>Close air support, contact patrols</td><td>Only when your own side is attacking in the sector; troops and tanks advance below you</td></tr><tr><td>Routine patrols, cross-country flights</td><td>Quiet sectors; twice as often in December to February; rarely in a battle (15%)</td></tr><tr><td>Test flights</td><td>After the mechanics have been at your machine; rarely in a battle (30%)</td></tr><tr><td>Squadron training</td><td>In the weeks after a unit forms (six times as likely) or takes on a new type (2.5 times)</td></tr><tr><td>Lone wolf</td><td>Once you have three victories</td></tr><tr><td>Rail targets</td><td>Bridges on the enemy's railways 1.8 times as likely; photographed heavy dumps 5 times</td></tr></tbody></table></div>
+</div>
+
+<div class="sheet">
+<h2 id="loop">The core loop</h2>
+<p class="lead2">Every mission you fly changes three things that shape the next one: how the squadron feels, how you get on with
+the men around you, and how well each army is supplied.</p>
+<ol class="dayloop"><li><b>Orders</b><span>The day&#x27;s mission and who flies it</span></li><li><b>Briefing</b><span>The route, the target and the enemy</span></li><li><b>Hangar</b><span>Your machine, its payload and fuel</span></li><li><b>The flight</b><span>Flown in IL-2</span></li><li><b>Combat report</b><span>Claims, witnesses, losses</span></li><li><b>Evening</b><span>The Mess, the post, the news</span></li></ol>
+<p class="small muted" style="text-align:center">... and round again the next morning.</p>
+<div class="three">
+<div class="slip"><b>Morale</b><p>decides how big your flights are, how well your wingmen fly, and whether you can stay at the front past a tour.</p></div>
+<div class="slip"><b>Comrades</b><p>decide who flies beside you, how well they fly, whose word backs your claims, and how hard a loss hits you.</p></div>
+<div class="slip"><b>Supply</b><p>decides how much each side can put into the air and onto the ground in your sector, and how fast your machines come back from the repair shed.</p></div></div>
+<p>The railways, front lines, battles, squadrons and aces come from the historical record. The rules that connect them are the game's own.</p>
+
+<h3 id="morale">Squadron morale</h3>
+<div class="row"><div><p>Squadron morale is the mood of the whole unit, from 1 (very poor) to 10 (excellent). Every squadron has a
+natural resting level, set by its historical reputation and the aces on strength: an elite unit full of aces rests high, an
+ordinary one in the middle. When an ace is killed, captured or posted away, the resting level drops with him.</p>
+<p>After each mission morale moves with how it went. Confirmed victories lift it, a mission with nobody lost lifts it a little,
+every man lost pulls it down, and losing you hits it hardest. Victories count once they are confirmed, a few days later. Each day
+morale drifts a little of the way back to its resting level, so a bad week fades over a few quiet weeks and a lucky streak wears
+off the same way.</p></div>
+<div><div class="tbl"><table><thead><tr><th>Morale</th><th>What it changes</th></tr></thead><tbody><tr><td>Very low</td><td>Smaller flights, every wingman flies worse, no combined flights</td></tr><tr><td>Good</td><td>The CO and the medical officer let you stay on at the end of a tour</td></tr><tr><td>Very high</td><td>Average wingmen may fly better than usual</td></tr></tbody></table></div>
+<p class="small">Enemy squadrons follow the same rules. The Fly page shows the enemy units near you with their likely morale.</p></div></div>
+
+<h3>Your own morale and life at home</h3>
+<p>Your pilot's morale starts from the squadron's and is pushed up or down by his own life. Every event fades: its effect halves
+about every month. His biography mixes real history (his squadron, its battles, the news of the day) with a fictional personal
+life (family, letters, marriage, grief); when you enlist you choose a path a real airman of your nation took, your own story, or a
+random one.</p>
+<div class="tbl"><table><thead><tr><th>Lifts him</th><th>Weighs on him</th></tr></thead><tbody><tr><td>Leave at home (the biggest lift of all)</td><td>Leave refused during a battle</td></tr><tr><td>A child born, marrying on leave</td><td>Bad news from home</td></tr><tr><td>His first victory reaching home</td><td>A raid on his home town</td></tr><tr><td>Saving a squadron mate, or being saved</td><td>Losing a friend: the closer, the harder</td></tr><tr><td>Post from home</td><td></td></tr></tbody></table></div>
+<p>Some events are <b>decision cards</b>: marry now or wait, ask for leave, who writes to a lost comrade's family. Each choice leads
+to different events. Over time a pilot picks up <b>traits</b>: an old soldier takes losses better, a family man gets more letters,
+a homesick man feels bad news harder, steady nerves soften bad news, and grief makes good news count for less for a while.</p>
+
+<h3 id="fatigue">Fatigue and experience</h3>
+<p>In the end morale, fatigue, experience and friendship become one thing in the mission: how well each AI pilot flies.
+Every sortie tires a man, a fight more; each day off takes some of it away. An exhausted man is stood down while the CO has enough
+fit pilots. On a battle day with two hard sorties a man fresh at breakfast can be close to exhausted by evening. Wingmen use IL-2's
+four skill levels; replacements arrive green and improve with missions and victories, and historical aces fly near the top.</p>
+<div class="tbl"><table><caption>A tired veteran in a shaken squadron can fly like a new replacement; rested, happy and beside his best friend, like one of the best.</caption><thead><tr><th>Starting from his experience</th><th>Skill</th></tr></thead><tbody><tr><td>Tired</td><td>one level worse</td></tr><tr><td>Squadron morale very low</td><td>one level worse</td></tr><tr><td>Squadron morale very high</td><td>may fly one level better</td></tr><tr><td>Flying beside his close friend (you)</td><td>flies better</td></tr></tbody></table></div>
+
+<h3 id="comrades">Comrades</h3>
+<div class="row"><div><p>You have a standing with every man in the squadron, from deep rivalry to close friendship. It grows from
+flying together (a lot at first, less as you get used to each other), saving each other's lives in the air, a statement from him
+that confirmed your victory, and card games in the Mess. A "save" comes from IL-2's own mission log: an enemy on a comrade's tail
+that you shot down, or the other way round.</p>
+<p class="ladder"><span>Rival</span><span>Comrade</span><span>Friend</span><span>Trusted friend</span><span>Close friend</span></p></div>
+<div><div class="tbl"><table><thead><tr><th></th><th>What it changes</th></tr></thead><tbody><tr><td>Who flies with you</td><td>Friends ask to fly beside you; rivals fly with you less. Your flight becomes "your" men.</td></tr><tr><td>How they fly</td><td>A close friend flies better beside you.</td></tr><tr><td>Your claims</td><td>A trusted friend's statement weighs more, a rival's less.</td></tr><tr><td>A loss</td><td>Costs your own morale, more the closer he was; a trusted or close friend leaves you grieving.</td></tr></tbody></table></div></div></div>
+
+<h3>Victory claims and witnesses</h3>
+<p>Every enemy machine you shoot down becomes a claim, with its time, place and side of the lines. You tick the witnesses who could
+have seen it (a pilot of your flight who came home and was close by, your own guns, flak or balloons nearby, or the troops in the
+line) and the answer comes back a few days later. Each service judged claims its own way:</p>
+<div class="tbl"><table><thead><tr><th>Service</th><th>What confirms a claim</th></tr></thead><tbody><tr><td>German</td><td>A witness, or the wreck on the German side. A trusted friend as witness helps, a rival hurts.</td></tr><tr><td>British</td><td>Wing accepting the report. "Out of control" counts as a victory.</td></tr><tr><td>French and American</td><td>A witness on the ground; fellow pilots are not enough. Without one, a probable.</td></tr><tr><td>Belgian</td><td>The machine falls in friendly lines or is seen by friendly troops.</td></tr></tbody></table></div>
+<p>One confirmed victory reaches almost everything: squadron morale, the witness's standing with you, promotion, the next
+decoration, a better chance of transfer, and, for your first, a letter home.</p>
+
+<h3 id="supply">Supply</h3>
+<div class="row"><div><p>Both armies lived on their railways, and so does the campaign. The network is IL-2's own: its railways,
+stations and railway bridges.</p>
+<p><b>How it flows.</b> Supplies enter where a railway leaves the map on a side's own ground and travel along the best route to the
+railheads, the stations a little behind the front. Every station and bridge has a condition, and none can pass on more than its
+condition allows, so one wrecked bridge chokes everything beyond it. Stations off the railway are fed by road and light railway, at
+a loss. Each railhead keeps a dump; steady flow counts for more than what is piled up.</p>
+<p><b>What it allows.</b> Good supply lets a side make its full effort. As it falls, fewer flights, guns and lorries appear in that
+sector and your squadron has fewer serviceable machines; damaged machines stay longer in the repair shed.</p>
+<p><b>Day by day.</b> Stations and bridges are repaired and dumps refill. Before an offensive the attacker's dumps fill; during a
+battle both sides' dumps drain. Working factories near a railhead fill it faster. Each day both sides' bombers raid the other's
+railheads, more often in battles and later in the war.</p>
+<p><b>What your missions do.</b> Bombing an enemy station damages it and burns its dumps. Cutting a railway bridge starves the line
+beyond it until it is repaired. Reconnaissance photographs the railheads and reports heavy dumps, which then turn up far more often in
+your bombing orders.</p></div>
+<div><figure class="shot"><img src="img/app/supply.jpg" alt="The Supply page, 15 May 1917: the German sector well supplied (79%), and the railways and railheads that feed it." loading="lazy"><figcaption>The Supply page, 15 May 1917: the German sector well supplied (79%), and the railways and railheads that feed it.</figcaption></figure>
+<div class="tbl"><table><caption>Other targets behind the lines remember what was done to them; you see the damage when you fly past.</caption><thead><tr><th>Target</th><th>Hit, it...</th></tr></thead><tbody><tr><td>Factory</td><td>feeds its side's railheads less, and takes weeks to rebuild</td></tr><tr><td>Road bridge</td><td>stops traffic over it and cuts supply to stations fed by road</td></tr><tr><td>Aerodrome</td><td>puts up fewer flights, or none for a few days if wrecked; when yours is bombed, morale drops and machines go to the shed</td></tr><tr><td>Batteries</td><td>mean fewer guns around targets nearby</td></tr><tr><td>Town</td><td>weighs on your conscience, divides your comrades, and may bring a reprisal raid on one of your own towns</td></tr></tbody></table></div></div></div>
+<p>The front itself stays historical: it moves battle by battle along the lines it really held, never because of how you fly.
+Supply, morale and losses change how hard a battle is to fly in, not who wins it.</p>
+
+<h3>Your career</h3>
+<div class="tbl"><table><thead><tr><th></th><th>How it works</th></tr></thead><tbody><tr><td>Promotion</td><td>Days at the front and victories add up to a score; each threshold is one step up your service's ranks, with its period badge. A German officer with a long tally may be offered his own Jasta.</td></tr><tr><td>Decorations</td><td>Each nation's own, from the Iron Cross and the Pour le Mérite to the Military Cross, the Croix de Guerre and the Distinguished Service Cross. Squadron mates earn them by the same rules.</td></tr><tr><td>Transfers</td><td>Victories, missions, rank, decorations and command help; asking for an elite unit or during an offensive hurts. If refused, ask again after a month.</td></tr><tr><td>Wounds</td><td>Most mean a few weeks in hospital, the worst months. A prisoner rarely escapes.</td></tr><tr><td>Leave</td><td>Every two to three months, for a fortnight (sometimes a month for German pilots), never during an offensive.</td></tr><tr><td>Tours (British)</td><td>Six to nine months, then six at home. With good squadron morale you can stay on; after a second tour, a staff post or a squadron.</td></tr></tbody></table></div>
+<p>Being killed or taken prisoner ends the career and costs the squadron morale. With Ironman on there is no skipping a mission.</p>
+
+<h3>Three loops to watch for</h3>
+<div class="three">
+<div class="slip"><b>The losing spiral</b><p>Losses lower morale. Very low morale shrinks the flights and every wingman flies worse,
+which brings more losses. The way out: the daily drift back, quiet days, leave, a confirmed victory or two, and rest.</p></div>
+<div class="slip"><b>The band of brothers</b><p>Flying together, saving each other and cards in the Mess make friends. Friends fly
+beside you, close friends fly better and their word backs your claims: more victories, fewer losses, more friendship. The price is
+that losing a close friend hits hard.</p></div>
+<div class="slip"><b>The supply war</b><p>Reconnaissance finds the dumps, bombing orders follow, stations and bridges are damaged. The
+enemy's effort in the sector falls, your missions meet fewer flights and guns, fewer losses keep morale up. The enemy does the same to
+you.</p></div></div>
+</div>
+
+<div class="sheet">
+<h2 id="sky">The sky around you</h2>
+<div class="row flip"><div><figure class="print tilt"><span class="mount"><img src="img/period/39399af82d.jpg" alt="The Imperial German Air Service, 1914-1918. Albatros D.Vs of Jagdstaffel (Jasta) 12 lined up at" loading="lazy"></span><figcaption>The Imperial German Air Service, 1914-1918. Albatros D.Vs of Jagdstaffel (Jasta) 12 lined up at. <a href="https://commons.wikimedia.org/wiki/File:The_Imperial_German_Air_Service,_1914-1918._Q69099.jpg">Unknown author, Public domain, via Wikimedia Commons</a></figcaption></figure></div><div>
+<p><b>A busy sector.</b> Up to about 70 aircraft of both sides. Fighter flights of 5-8, two-seaters of 2-3, many two-seaters escorted.
+During one of the 23 historical battles activity in that area rises, and low supply thins it out.</p>
+<p><b>AI flights.</b> Every AI flight of 3 or more breaks off and heads home once half of it has been shot down (the debrief says
+where). Two-seaters with an escort press on along their route; without one they spend less time over the lines and turn for home at
+lighter damage. Escorts stay with their two-seaters; free-hunting patrols go for what they see.</p>
+<p><b>Night operations.</b> Night bombing for the 28 bomber and night-fighter units (the German Bombengeschwader from 1917, British F.E.2b and
+Handley Page squadrons, French groups), flown after dark in clear or light-cloud weather, singly or in small numbers.</p>
+<p><b>Historical aces</b> live and die on their historical dates. They fly in your flight now and then, and by name in their own
+squadrons' AI flights, in their personal skins when installed. Shot down, they return 7-25 days later.</p></div></div>
+</div>
+
+<div class="sheet">
+<h2 id="mess">The Mess</h2>
+<div class="row"><div>
+<p>The Mess is where your pilot spends the evening with his squadron mates, and the one place where friendships are made away from the
+air. It is an illustrated room where every object leads somewhere: a gramophone with 93 period records, a history room of
+27 real wartime films and newsreels, the papers for the news, and the notice board for the day's orders.</p>
+<p>At the card table you play your nation's game with the men of your squadron: Skat for the Germans, Pontoon for the British, poker
+for the Americans, and Belote for the French and Belgians. There are chess, dice and darts too.</p>
+<p>Cards move your standing with the men you play. Partnering a man brings you closest; taking his money does not. A friend made at
+the card table is more likely to fly beside you, and a close friend flies better. The price is the same as in the air: the closer the
+friendship, the harder a loss hits.</p></div>
+<figure class="shot"><img src="img/app/mess.jpg" alt="The Kasino of Jasta 4 in a requisitioned château. The room is an AI-generated illustration, labelled as such in the app." loading="lazy"><figcaption>The Kasino of Jasta 4 in a requisitioned château. The room is an AI-generated illustration, labelled as such in the app.</figcaption></figure></div>
+</div>
+
+<div class="sheet">
+<h2 id="weather">Weather, the log and the replay</h2>
+<div class="two"><div><p><b>Weather</b> on every campaign day is the weather that really happened: 1645 days of historical
+records, daily reanalysis, station observations from 5 stations (KNMI Vlissingen and Maastricht, Météo-France
+Dunkerque, Paris and Châlons) and written accounts. A day is <i>poor</i> when it is overcast or brings 3 mm of rain; a recorded storm
+or heavy rain washes it out. Poor days in quiet sectors can pass without operations; on a washed-out day you fly anyway or stand down.</p>
+<p><b>Bad weather is when everything recovers</b>: fatigue falls, morale drifts back, machines come out of the shed, stations are
+repaired and dumps refill. A run of fine weather in a battle does the opposite.</p></div>
+<div><p><b>The combat report</b> reads IL-2's log: claims with time and place, witnesses with their distances, losses, flying hours
+for you and every pilot who flew with you, and machine damage. The <b>replay</b> plays the mission on the map with every unit,
+kill, death and destroyed building, bridge or vehicle where it happened. From here the loop closes: morale, friendships and supply
+move, and tomorrow's mission is built from them.</p></div></div>
+<figure class="shot"><img src="img/app/debrief.jpg" alt="The combat report page, waiting for IL-2&#x27;s log, with the replay map beside the form." loading="lazy"><figcaption>The combat report page, waiting for IL-2&#x27;s log, with the replay map beside the form.</figcaption></figure>
+</div>
+</main>
+<footer><a class="lockup" href="index.html"><span class="b"></span><span class="w">OVER THE LINES</span><span class="r"></span></a>
+<p>Over the Lines 0.1 is an unofficial dynamic historical campaign for IL-2 Great Battles: Flying Circus.
+Get the game on <a href="https://store.steampowered.com/bundle/62284" rel="noopener">Steam</a> or from the <a href="https://il2sturmovik.com/store/flying-circus" rel="noopener">IL-2 store</a>.</p>
+<p class="disc">Over the Lines is an independent, free fan project. It is not made, endorsed, sponsored or supported by 1C Game Studios, Ugra Media or Valve, and is not an official IL-2 Sturmovik product. IL-2 Sturmovik, IL-2 Great Battles and Flying Circus are trademarks of their owners, named here only to say which game Over the Lines works with. The store links go to the developer's own pages; we earn nothing from them.</p>
+<p>Period photographs are credited under each picture and on the <a href="credits.html">picture
+credits</a> page; the campaign's own sources are listed in the app's Credits page.</p>
+</footer>
+</body></html>
